@@ -108,7 +108,7 @@ Full-stack cosmetics e-commerce app built with React, TypeScript, Node.js, Expre
 
 A festival photography archive for Durg and Bhilai.
 
-<img width="320" height="624" alt="dfv-demo" src="https://github.com/user-attachments/assets/0f9b9c02-dcfd-44d5-a00b-91cf4c102ea4" />
+<img width="280" alt="dfv-demo" src="https://github.com/user-attachments/assets/0f9b9c02-dcfd-44d5-a00b-91cf4c102ea4" />
 
 
 Tech Stack:
