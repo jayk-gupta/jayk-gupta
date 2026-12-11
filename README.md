@@ -1,21 +1,22 @@
 <h1 align="center">Hi 👋, I'm Jay Kumar Gupta</h1>
 
 <p align="center">
-Frontend-Focused Full Stack Developer | Angular · React · Next.js · TypeScript
+Full Stack Developer | Angular · React · Next.js · TypeScript · .NET · Node.js
 </p>
 
 <p align="center">
-I build user-focused web applications: reusable UI components, dashboards, authentication flows, and full-stack features.
+I build full-stack web apps with clean UIs, solid APIs, and well-structured backends.
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 💼 Frontend-focused Full Stack Developer with 1+ year of experience building enterprise web applications with Angular, .NET, and SQL Server
-- 🚀 I also work with React, Next.js, and Node.js through internships and personal projects
-- 🌱 Currently learning **Next.js, system design, and DSA**
-- 💡 I enjoy building reusable UI components, dashboards, and authentication flows
+- 🧠 I love building things, brainstorming ideas, and figuring out how stuff works under the hood
+- 🛠️ Happiest when I'm turning a rough idea into a working app, from the UI down to the database
+- 🔁 I work across stacks: Angular, React and Next.js on the front, .NET and Node.js on the back
+- 🤖 I use AI tools like Claude Code and GitHub Copilot to build faster, and I like understanding what they write
+- 🌱 Currently learning **Next.js, PostgreSQL, and DSA**
 - 👨‍💻 Portfolio: https://jaykgupta.netlify.app/
 - 📝 Articles: https://hashnode.com/@jaykgupta
 - 📫 Reach me: **jayesh.gupta3224@gmail.com**
@@ -24,10 +25,9 @@ I build user-focused web applications: reusable UI components, dashboards, authe
 
 ## 🚀 Currently Working On
 
-- ERPFlow, an ERP dashboard (Next.js, TypeScript, PostgreSQL)
-- Advanced React & Next.js
+- **Durg Festival Vibes**, a festival photography archive (Next.js, TypeScript, PostgreSQL)
+- Next.js and PostgreSQL
 - Data Structures & Algorithms
-- System design fundamentals
 
 ---
 
@@ -42,35 +42,46 @@ I build user-focused web applications: reusable UI components, dashboards, authe
 
 # 💻 Tech Stack
 
-### Frontend
+### Languages
 
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next JS](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![ShadCN](https://img.shields.io/badge/ShadCN-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![T-SQL](https://img.shields.io/badge/T--SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+
+### Frontend
+
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Next JS](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=for-the-badge&logo=reactivex&logoColor=white)
 ![Redux Toolkit](https://img.shields.io/badge/Redux%20Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![ShadCN](https://img.shields.io/badge/ShadCN-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
 
 ### Backend
 
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![NodeJS](https://img.shields.io/badge/node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![ExpressJS](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
+![ExpressJS](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
+![.NET](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ADO.NET](https://img.shields.io/badge/ADO.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Entra ID](https://img.shields.io/badge/Entra%20ID%20(MSAL)-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 
 ### Database
 
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 
-### Tools & Platforms
+### Tools & AI-Assisted Development
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
 
 ---
 
@@ -78,40 +89,49 @@ I build user-focused web applications: reusable UI components, dashboards, authe
 
 ### 💄 Glam Luv
 
-AI-powered cosmetics e-commerce platform built with React, Node.js, Express, MongoDB, and the Gemini API.
+Full-stack cosmetics e-commerce app built with React, TypeScript, Node.js, Express, MongoDB, and the Gemini API.
 
 ⭐ Features
 
-- OTP-based authentication with JWT sessions
-- AI beauty chatbot with image-based recommendations (Gemini API)
-- Category browsing and pagination across 900+ products
-- Cart and account management with Redux Toolkit
+- 900+ product catalog with server-side pagination using MongoDB aggregation pipelines
+- bcrypt password hashing and JWT sessions in HTTP-only cookies
+- Cart and account management with Redux Toolkit (RTK Query)
 - Rate limiting on login and chatbot routes
+- Deployed on Vercel (React frontend and Express API)
 
 🔗 Live Demo: https://ecom-frontend-swart.vercel.app/
-💻 Source: https://github.com/jayk-gupta/YOUR-REPO-NAME
+💻 Source: https://github.com/jayk-gupta/glam-luv-ecommerce
 
 ---
 
-### 🚀 ERPFlow (In Progress)
+### 📸 Durg Festival Vibes (In Progress)
 
-An ERP dashboard built with Next.js, focused on clean architecture and a well-structured frontend.
+A festival photography archive for Durg and Bhilai.
 
 Tech Stack:
 
 - Next.js
 - TypeScript
 - Tailwind CSS
-- ShadCN UI
-- PostgreSQL
+- PostgreSQL (Neon) with Drizzle ORM
+
+---
+
+### 🌍 Web Resource Hub (Open Source, GSSoC 2023)
+
+Created an open-source frontend resource hub; reviewed pull requests and guided 50+ contributors.
+
+💻 Source: https://github.com/jayk-gupta/web-resources-project
 
 ---
 
 # 📊 GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=jayk-gupta&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/> ![](https://github-readme-streak-stats.herokuapp.com/?user=jayk-gupta&theme=dark&hide_border=false)<br/> ![](https://github-readme-stats.vercel.app/api/top-langs/?username=jayk-gupta&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+![](https://github-readme-stats.vercel.app/api?username=jayk-gupta&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=jayk-gupta&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=jayk-gupta&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
-
 
 ## 🐍 Contribution Snake
 
